@@ -1,0 +1,36 @@
+name: Check paper release
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'papers/**'
+      - 'downloads/**'
+      - 'SHA256SUMS'
+      - 'tools/check_release.py'
+      - '.github/workflows/paper-release.yml'
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the publications
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: eliminatenoise/Papers-and-Publications
+          ref: ${{ github.repository == 'eliminatenoise/Papers-and-Publications' && github.sha || 'main' }}
+          persist-credentials: false
+      - name: Check out the compatibility copies
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: eliminatenoise/NeuroTranslation
+          ref: ${{ github.repository == 'eliminatenoise/NeuroTranslation' && github.sha || 'main' }}
+          path: mirror
+          sparse-checkout: |
+            papers/current
+            papers/downloads
+            docs/papers/current
+          persist-credentials: false
+      - run: python3 tools/check_release.py mirror

@@ -1,0 +1,258 @@
+{
+  "scope": "Fonts embedded in the four PDFs of this edition, their licence texts, and the font files the source download builds them from.",
+  "PDFs": [
+    {
+      "filename": "neurotranslation-technical.pdf",
+      "edition": "Technical",
+      "sha256": "30666ae3841147ee5dc8d50d64a22bd864b1e0f32713c00f3a15cadf71c6f297",
+      "bytes": 271793
+    },
+    {
+      "filename": "neurotranslation-simple.pdf",
+      "edition": "Simple",
+      "sha256": "c07cb08d1e38a3c65143247cfc72aad8130707acbf00ba63702f7ba5f2ce0967",
+      "bytes": 286250
+    },
+    {
+      "filename": "brain2body-technical.pdf",
+      "edition": "Technical",
+      "sha256": "29ce4e0ac793f75b5a97f32702daea0a0569d2ff04ab08ab7fdae8808cfd0976",
+      "bytes": 144958
+    },
+    {
+      "filename": "brain2body-simple.pdf",
+      "edition": "Simple",
+      "sha256": "02f9fbde57d1f96290dc7fbdf89d2cf8c29f56624dbe13dc494320b1b907e92a",
+      "bytes": 153518
+    }
+  ],
+  "font_families": [
+    "Noto Sans",
+    "Noto Sans Mono",
+    "Fira Math"
+  ],
+  "notices": [
+    {
+      "path": "third-party-notices/Noto-OFL.txt",
+      "bytes": 4396,
+      "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+      "unmodified_from_retained_source": true
+    },
+    {
+      "path": "third-party-notices/FiraMath-LICENSE.txt",
+      "bytes": 4367,
+      "sha256": "573c14d3ddf557b59bf1fb5537a116a85f264654cdb9ba194ac305acd8ce5dc6",
+      "unmodified_from_retained_source": true
+    }
+  ],
+  "primary_sources": [
+    {
+      "family": "Noto",
+      "repository": "https://github.com/notofonts/latin-greek-cyrillic",
+      "ref": "heads/main",
+      "commit": "ffaec0a756877220dbf718ce08b8479a0be82479",
+      "license_URL": "https://github.com/notofonts/latin-greek-cyrillic/blob/ffaec0a756877220dbf718ce08b8479a0be82479/OFL.txt"
+    },
+    {
+      "family": "FiraMath",
+      "repository": "https://github.com/firamath/firamath",
+      "ref": "tags/v0.3",
+      "commit": "8f1423fbfcc659c44772d2523be82073eb26ad3a",
+      "license_URL": "https://github.com/firamath/firamath/blob/8f1423fbfcc659c44772d2523be82073eb26ad3a/LICENSE"
+    }
+  ],
+  "limits": [
+    "The PDFs embed subsets of the seven font files listed under source_font_files, which are published in the source download with their SHA-256. Which upstream release each file was taken from has not been traced; the licence texts were copied from the commits named under primary_sources.",
+    "The retained Fira copyright is 2018--2020. Primary v0.3 says 2018 and current main says 2018--2023; the remaining license text is byte-identical. The selected-source notice is preserved unchanged.",
+    "Fira Math is embedded only in the two NeuroTranslation editions, which set mathematics; the two Brain2Body editions embed Noto Sans and Noto Sans Mono only.",
+    "No DejaVu font is embedded in this edition (the previous edition carried DejaVu Sans in its figures).",
+    "These notices cover the fonts. Dataset credits and licences are in NOTICE.md."
+  ],
+  "standalone_font_files_included": false,
+  "selected_PDFs_contain_embedded_font_programs": true,
+  "recorded_PDF_font_table_rows": {
+    "neurotranslation-technical.pdf": [
+      {
+        "name": "NotoSans-Bold",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSans-Regular",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSans-Italic",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSans-Bold",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSans-Regular",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSans-Regular",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "FiraMath-Regular-Identity-H",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSansMono-Regular",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      }
+    ],
+    "neurotranslation-simple.pdf": [
+      {
+        "name": "NotoSans-Bold",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSans-Regular",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSans-Italic",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSans-Bold",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSans-Regular",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSans-Regular",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "FiraMath-Regular-Identity-H",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSansMono-Regular",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      }
+    ],
+    "brain2body-technical.pdf": [
+      {
+        "name": "NotoSans-Bold",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSans-Regular",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSans-Italic",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSansMono-Regular",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      }
+    ],
+    "brain2body-simple.pdf": [
+      {
+        "name": "NotoSans-Bold",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSans-Regular",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSans-Italic",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      },
+      {
+        "name": "NotoSansMono-Regular",
+        "embedded": "yes",
+        "subsetted": "yes",
+        "unicode": "yes"
+      }
+    ]
+  },
+  "source_font_files": [
+    {
+      "file_in_source_zip": "source/fonts/FiraMath-Regular.otf",
+      "sha256": "2028cbd3dd4d8c0cf1608520eb4759956a83a67931d7b6d8e7c313520186e35b"
+    },
+    {
+      "file_in_source_zip": "source/fonts/NotoSans-Bold.ttf",
+      "sha256": "1df075a380fc7cb898acf64c1f7b3b4dd780de3caa860178bf929de35817a913"
+    },
+    {
+      "file_in_source_zip": "source/fonts/NotoSans-BoldItalic.ttf",
+      "sha256": "1b602a9d6353be42c91df097a4857b69fa2696f26703d7a33b54a15d87c2622c"
+    },
+    {
+      "file_in_source_zip": "source/fonts/NotoSans-Italic.ttf",
+      "sha256": "467e3f89eeca4108bb8710a2b9e0cf2281ac56d5b0609211a83776d0505eecb5"
+    },
+    {
+      "file_in_source_zip": "source/fonts/NotoSans-Regular.ttf",
+      "sha256": "478c558ea716033cd60c03438f628dfa75694dcf6b5f6d505a2f05fd2b4f3823"
+    },
+    {
+      "file_in_source_zip": "source/fonts/NotoSansMono-Bold.ttf",
+      "sha256": "a21ea0ba6ea49fda7b34ca39a504b487f1130885d36e1a4f9f4255b3ba6994bc"
+    },
+    {
+      "file_in_source_zip": "source/fonts/NotoSansMono-Regular.ttf",
+      "sha256": "65b5e2b2c4a1fba9ae8be1f026cb35b03dcb8886d9b2a4147054fde12f7e767d"
+    }
+  ],
+  "source_font_files_note": "The seven font files are not in this folder or in the papers ZIP; they are in the source ZIP, under source/fonts/."
+}
