@@ -1,12 +1,14 @@
 # Papers & Publications
 
-Read the NeuroTranslation and Brain2Body working papers here. Each paper is available as a PDF in two editions.
+**NeuroTranslation proposes how a brain could direct a body with different anatomy, including a robot.** It examines a physics engine's role in training and deployment, the recordings needed to test the full movement and feedback loop, and results from a simulated arm. **Brain2Body** asks how to tell whether someone has learned a movement they previously needed help to perform.
 
 The Simple editions explain the work step by step. The Technical editions give the methods and results in more compact form.
 
 ## NeuroTranslation
 
-The paper tests whether adding brain or muscle recordings improves forecasts based on earlier movement. It reports where adding a recording helps and where it makes the forecast worse.
+A hand and a two-jaw gripper can lift the same cup using different movements. The paper describes how a model could learn that task from brain, muscle, movement and force data, check a command against the receiving body's mechanics, then use feedback to correct the next command. Earlier studies demonstrated robotic control across distance and the benefit of returning touch information. The proposed advance is to make transfer work across unfamiliar bodies and tasks. [Remote control study](https://doi.org/10.1038/35042582) · [Robotic touch study](https://doi.org/10.1126/science.abd0380)
+
+In one wrist study, holding the last angle gave 7.92° of error a quarter of a second later. Using recent angles and the time since the cue reduced it to 4.05°. Adding scalp electrical readings raised it to 4.52° on the same three people. That comparison puts a number on the value of the extra recording. NDT3 addresses a related task using spikes recorded inside the brain. The wrist study uses its own recordings and scoring rule. [Wrist results and methods](https://github.com/eliminatenoise/NeuroTranslation/tree/main/benchmarks/wrist-pointing-temporal) · [NDT3 paper](https://papers.nips.cc/paper_files/paper/2025/file/a00000e6a2208172700510bcd69d48e9-Paper-Conference.pdf)
 
 [Technical](https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf) · [Download PDF](https://raw.githubusercontent.com/eliminatenoise/Papers-and-Publications/main/papers/neurotranslation-technical.pdf)
 
@@ -14,7 +16,7 @@ The paper tests whether adding brain or muscle recordings improves forecasts bas
 
 ## Brain2Body
 
-The paper proposes a way to test how much of a skill someone keeps after machine guidance stops. It sets out the experiments and the results they would need to show.
+Bouton and colleagues linked brain recordings to forearm stimulation to enable hand movement. Lorach and colleagues linked brain recordings to spinal stimulation for walking and also reported improved walking with the interface switched off. Brain2Body proposes a test of teaching. Its piano experiment compares learners given guidance with learners given equal practice, then tests what they can play after guidance stops and on an unfamiliar task. The paper sets out the experiment and the evidence it would take to show lasting learning. [Hand movement study](https://doi.org/10.1038/nature17435) · [Walking study](https://doi.org/10.1038/s41586-023-06094-5)
 
 [Technical](https://eliminatenoise.github.io/Papers-and-Publications/papers/brain2body-technical.pdf) · [Download PDF](https://raw.githubusercontent.com/eliminatenoise/Papers-and-Publications/main/papers/brain2body-technical.pdf)
 
@@ -22,7 +24,7 @@ The paper proposes a way to test how much of a skill someone keeps after machine
 
 ## Backslash of the Brain
 
-The atlas shows selected routes between muscles, organs, the spinal cord and the brain. Open the interactive view to turn the models and follow the routes.
+Use the atlas to locate structures discussed in the papers. It adds guided routes for sensing and movement to labelled brain surfaces, microscope sections and organ models. The routes explain published anatomy. The experiments in the papers supply separate evidence about function.
 
 [Read the atlas](https://eliminatenoise.github.io/Interoceptomics/atlas/backslash/atlas.pdf) (PDF)
 
