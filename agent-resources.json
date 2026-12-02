@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json",
+  "version": "1.0",
+  "name": "Papers & Publications",
+  "description": "Download the current Simple and Technical editions of NeuroTranslation and Brain2Body. The publication manifest lists a SHA-256 checksum for each PDF.",
+  "url": "https://eliminatenoise.github.io/Papers-and-Publications/",
+  "isPartOf": {
+    "@id": "https://eliminatenoise.github.io/NeuroTranslation/projects/catalog.json"
+  },
+  "isBasedOn": "https://github.com/eliminatenoise/Papers-and-Publications",
+  "isAccessibleForFree": true,
+  "conditionsOfAccess": "Use HTTP GET without signing in. Check the linked credits before reusing a resource. The project dedicates its own material under CC0. Outside material retains its source terms.",
+  "license": "https://raw.githubusercontent.com/eliminatenoise/Papers-and-Publications/main/LICENSE",
+  "usageInfo": "https://raw.githubusercontent.com/eliminatenoise/Papers-and-Publications/main/papers/NOTICE.md",
+  "potentialAction": [
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#neurotranslation-technical",
+      "identifier": "neurotranslation-technical",
+      "name": "Read NeuroTranslation · Technical",
+      "description": "Download the current Technical edition of NeuroTranslation as a PDF.",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf",
+        "contentType": "application/pdf"
+      }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#neurotranslation-simple",
+      "identifier": "neurotranslation-simple",
+      "name": "Read NeuroTranslation · Simple",
+      "description": "Download the current Simple edition of NeuroTranslation as a PDF.",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf",
+        "contentType": "application/pdf"
+      }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#brain2body-technical",
+      "identifier": "brain2body-technical",
+      "name": "Read Brain2Body · Technical",
+      "description": "Download the current Technical edition of Brain2Body as a PDF.",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/brain2body-technical.pdf",
+        "contentType": "application/pdf"
+      }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#brain2body-simple",
+      "identifier": "brain2body-simple",
+      "name": "Read Brain2Body · Simple",
+      "description": "Download the current Simple edition of Brain2Body as a PDF.",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/brain2body-simple.pdf",
+        "contentType": "application/pdf"
+      }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#checksums",
+      "identifier": "checksums",
+      "name": "Verify a paper download",
+      "description": "Find the PDF path in SHA256SUMS. Compare the listed digest with the SHA-256 of the downloaded bytes.",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "urlTemplate": "https://raw.githubusercontent.com/eliminatenoise/Papers-and-Publications/main/SHA256SUMS",
+        "contentType": "text/plain"
+      }
+    }
+  ]
+}

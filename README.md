@@ -41,3 +41,5 @@ Use the atlas to locate structures discussed in the papers. It adds guided route
 The project dedicates its rights in the paper text to the public domain under [CC0 1.0](https://github.com/eliminatenoise/Papers-and-Publications/blob/main/LICENSE). The datasets, cited publications, software and fonts retain their own terms. [Credits and licences](papers/NOTICE.md).
 
 The earlier NeuroTranslation download addresses are compatibility copies for existing citations. Each paper release checks those copies against [the canonical file hashes](https://github.com/eliminatenoise/Papers-and-Publications/blob/main/SHA256SUMS).
+
+[Machine-readable resources (JSON)](https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json)
