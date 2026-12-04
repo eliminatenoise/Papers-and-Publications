@@ -79,6 +79,32 @@
         "urlTemplate": "https://raw.githubusercontent.com/eliminatenoise/Papers-and-Publications/main/SHA256SUMS",
         "contentType": "text/plain"
       }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#neurotranslation-calibration-technical",
+      "identifier": "neurotranslation-calibration-technical",
+      "name": "Read the forecast calibration protocol · Technical",
+      "description": "The proposed test compares forecasts with measured slipping when readings are complete, delayed or absent.",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf#page=49",
+        "contentType": "application/pdf"
+      }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#neurotranslation-calibration-simple",
+      "identifier": "neurotranslation-calibration-simple",
+      "name": "Read the forecast calibration protocol · Simple",
+      "description": "The proposed test compares forecasts with measured slipping when readings are complete, delayed or absent.",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf#page=57",
+        "contentType": "application/pdf"
+      }
     }
   ]
 }
