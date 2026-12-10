@@ -102,7 +102,7 @@
       "target": {
         "@type": "EntryPoint",
         "httpMethod": "GET",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf#page=58",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf#page=59",
         "contentType": "application/pdf"
       }
     },
@@ -115,7 +115,7 @@
         "@type": "EntryPoint",
         "httpMethod": "GET",
         "contentType": "application/pdf",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf?edition=2026-12-10-8ddd44297c3f#nameddest=shin-muscle-forecast"
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf?edition=2026-12-11-0efea4a8c028#nameddest=shin-muscle-forecast"
       }
     },
     {
@@ -127,7 +127,7 @@
         "@type": "EntryPoint",
         "httpMethod": "GET",
         "contentType": "application/pdf",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf?edition=2026-12-10-91db3ebbe6f1#nameddest=shin-muscle-forecast"
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf?edition=2026-12-11-987191f0b3ac#nameddest=shin-muscle-forecast"
       }
     }
   ]
