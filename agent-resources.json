@@ -89,7 +89,7 @@
       "target": {
         "@type": "EntryPoint",
         "httpMethod": "GET",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf#page=52",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf#page=54",
         "contentType": "application/pdf"
       }
     },
@@ -102,7 +102,7 @@
       "target": {
         "@type": "EntryPoint",
         "httpMethod": "GET",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf#page=61",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf#page=63",
         "contentType": "application/pdf"
       }
     },
@@ -115,7 +115,7 @@
         "@type": "EntryPoint",
         "httpMethod": "GET",
         "contentType": "application/pdf",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf?edition=2026-12-11-0e0575e60a2e#nameddest=shin-muscle-forecast"
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf?edition=2026-12-11-3b4b459a0718#nameddest=shin-muscle-forecast"
       }
     },
     {
@@ -127,7 +127,7 @@
         "@type": "EntryPoint",
         "httpMethod": "GET",
         "contentType": "application/pdf",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf?edition=2026-12-11-1694b4788478#nameddest=shin-muscle-forecast"
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf?edition=2026-12-11-c68227c0c2da#nameddest=shin-muscle-forecast"
       }
     },
     {
@@ -139,7 +139,7 @@
         "@type": "EntryPoint",
         "httpMethod": "GET",
         "contentType": "application/pdf",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf?edition=2026-12-11-0e0575e60a2e#nameddest=handle-physics"
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf?edition=2026-12-11-3b4b459a0718#nameddest=handle-physics"
       }
     },
     {
@@ -151,7 +151,31 @@
         "@type": "EntryPoint",
         "httpMethod": "GET",
         "contentType": "application/pdf",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf?edition=2026-12-11-1694b4788478#nameddest=handle-physics"
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf?edition=2026-12-11-c68227c0c2da#nameddest=handle-physics"
+      }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#handle-transfer-technical",
+      "identifier": "handle-transfer-technical",
+      "name": "Read the cross-animal handle forecast comparison · Technical",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "contentType": "application/pdf",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf?edition=2026-12-11-3b4b459a0718#nameddest=handle-transfer"
+      }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#handle-transfer-simple",
+      "identifier": "handle-transfer-simple",
+      "name": "Read the cross-animal handle forecast comparison · Simple",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "contentType": "application/pdf",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf?edition=2026-12-11-c68227c0c2da#nameddest=handle-transfer"
       }
     }
   ]
