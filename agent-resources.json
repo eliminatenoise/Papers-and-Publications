@@ -2,9 +2,9 @@
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json",
-  "version": "1.0",
+  "version": "2.0",
   "name": "Papers & Publications",
-  "description": "Download the current Simple and Technical editions of NeuroTranslation and Brain2Body. The publication manifest lists a SHA-256 checksum for each PDF.",
+  "description": "Read Brain2Body and NeuroTranslation online in Simple and Technical editions, with linked references and PDF downloads.",
   "url": "https://eliminatenoise.github.io/Papers-and-Publications/",
   "isPartOf": {
     "@id": "https://eliminatenoise.github.io/NeuroTranslation/projects/catalog.json"
@@ -20,12 +20,12 @@
       "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#neurotranslation-technical",
       "identifier": "neurotranslation-technical",
       "name": "Read NeuroTranslation · Technical",
-      "description": "Download the current Technical edition of NeuroTranslation as a PDF.",
+      "description": "Read the full Technical edition of NeuroTranslation in HTML.",
       "target": {
         "@type": "EntryPoint",
         "httpMethod": "GET",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf",
-        "contentType": "application/pdf"
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.html",
+        "contentType": "text/html"
       }
     },
     {
@@ -33,12 +33,12 @@
       "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#neurotranslation-simple",
       "identifier": "neurotranslation-simple",
       "name": "Read NeuroTranslation · Simple",
-      "description": "Download the current Simple edition of NeuroTranslation as a PDF.",
+      "description": "Read the full Simple edition of NeuroTranslation in HTML.",
       "target": {
         "@type": "EntryPoint",
         "httpMethod": "GET",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf",
-        "contentType": "application/pdf"
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.html",
+        "contentType": "text/html"
       }
     },
     {
@@ -46,12 +46,12 @@
       "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#brain2body-technical",
       "identifier": "brain2body-technical",
       "name": "Read Brain2Body · Technical",
-      "description": "Download the current Technical edition of Brain2Body as a PDF.",
+      "description": "Read the full Technical edition of Brain2Body in HTML.",
       "target": {
         "@type": "EntryPoint",
         "httpMethod": "GET",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/brain2body-technical.pdf",
-        "contentType": "application/pdf"
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/brain2body-technical.html",
+        "contentType": "text/html"
       }
     },
     {
@@ -59,12 +59,12 @@
       "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#brain2body-simple",
       "identifier": "brain2body-simple",
       "name": "Read Brain2Body · Simple",
-      "description": "Download the current Simple edition of Brain2Body as a PDF.",
+      "description": "Read the full Simple edition of Brain2Body in HTML.",
       "target": {
         "@type": "EntryPoint",
         "httpMethod": "GET",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/brain2body-simple.pdf",
-        "contentType": "application/pdf"
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/brain2body-simple.html",
+        "contentType": "text/html"
       }
     },
     {
@@ -89,8 +89,8 @@
       "target": {
         "@type": "EntryPoint",
         "httpMethod": "GET",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf#page=54",
-        "contentType": "application/pdf"
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.html#forecast-calibration",
+        "contentType": "text/html"
       }
     },
     {
@@ -102,8 +102,8 @@
       "target": {
         "@type": "EntryPoint",
         "httpMethod": "GET",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf#page=63",
-        "contentType": "application/pdf"
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.html#forecast-calibration",
+        "contentType": "text/html"
       }
     },
     {
@@ -114,8 +114,8 @@
       "target": {
         "@type": "EntryPoint",
         "httpMethod": "GET",
-        "contentType": "application/pdf",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf?edition=2026-12-11-3b4b459a0718#nameddest=shin-muscle-forecast"
+        "contentType": "text/html",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.html#shin-muscle-forecast"
       }
     },
     {
@@ -126,8 +126,8 @@
       "target": {
         "@type": "EntryPoint",
         "httpMethod": "GET",
-        "contentType": "application/pdf",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf?edition=2026-12-11-c68227c0c2da#nameddest=shin-muscle-forecast"
+        "contentType": "text/html",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.html#shin-muscle-forecast"
       }
     },
     {
@@ -138,8 +138,8 @@
       "target": {
         "@type": "EntryPoint",
         "httpMethod": "GET",
-        "contentType": "application/pdf",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf?edition=2026-12-11-3b4b459a0718#nameddest=handle-physics"
+        "contentType": "text/html",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.html#handle-physics"
       }
     },
     {
@@ -150,8 +150,8 @@
       "target": {
         "@type": "EntryPoint",
         "httpMethod": "GET",
-        "contentType": "application/pdf",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf?edition=2026-12-11-c68227c0c2da#nameddest=handle-physics"
+        "contentType": "text/html",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.html#handle-physics"
       }
     },
     {
@@ -162,8 +162,8 @@
       "target": {
         "@type": "EntryPoint",
         "httpMethod": "GET",
-        "contentType": "application/pdf",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf?edition=2026-12-11-3b4b459a0718#nameddest=handle-transfer"
+        "contentType": "text/html",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.html#handle-transfer"
       }
     },
     {
@@ -174,9 +174,159 @@
       "target": {
         "@type": "EntryPoint",
         "httpMethod": "GET",
-        "contentType": "application/pdf",
-        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf?edition=2026-12-11-c68227c0c2da#nameddest=handle-transfer"
+        "contentType": "text/html",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.html#handle-transfer"
       }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#brain2body-simple-guidance-options",
+      "identifier": "brain2body-simple-guidance-options",
+      "name": "Guidance options · Simple",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "contentType": "text/html",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/brain2body-simple.html#guidance-options"
+      }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#brain2body-technical-guidance-options",
+      "identifier": "brain2body-technical-guidance-options",
+      "name": "Guidance options · Technical",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "contentType": "text/html",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/brain2body-technical.html#guidance-options"
+      }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#neurotranslation-simple-handle-spike",
+      "identifier": "neurotranslation-simple-handle-spike",
+      "name": "Sensory spike forecasts · Simple",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "contentType": "text/html",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.html#handle-spike"
+      }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#neurotranslation-simple-individual-calibration",
+      "identifier": "neurotranslation-simple-individual-calibration",
+      "name": "Personal calibration · Simple",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "contentType": "text/html",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.html#individual-calibration"
+      }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#neurotranslation-technical-handle-spike",
+      "identifier": "neurotranslation-technical-handle-spike",
+      "name": "Sensory spike forecasts · Technical",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "contentType": "text/html",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.html#handle-spike"
+      }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#neurotranslation-technical-individual-calibration",
+      "identifier": "neurotranslation-technical-individual-calibration",
+      "name": "Personal calibration · Technical",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "contentType": "text/html",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.html#individual-calibration"
+      }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#brain2body-simple-pdf",
+      "identifier": "brain2body-simple-pdf",
+      "name": "Open Brain2Body · Simple (PDF)",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "contentType": "application/pdf",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/brain2body-simple.pdf"
+      }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#brain2body-technical-pdf",
+      "identifier": "brain2body-technical-pdf",
+      "name": "Open Brain2Body · Technical (PDF)",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "contentType": "application/pdf",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/brain2body-technical.pdf"
+      }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#neurotranslation-simple-pdf",
+      "identifier": "neurotranslation-simple-pdf",
+      "name": "Open NeuroTranslation · Simple (PDF)",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "contentType": "application/pdf",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf"
+      }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#neurotranslation-technical-pdf",
+      "identifier": "neurotranslation-technical-pdf",
+      "name": "Open NeuroTranslation · Technical (PDF)",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "contentType": "application/pdf",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf"
+      }
+    }
+  ],
+  "hasPart": [
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/papers/brain2body-simple.html",
+      "name": "Brain2Body: The Next Generation In Body-Brain Interfacing. (Simple)",
+      "dateModified": "2026-12-12",
+      "encodingFormat": "text/html"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/papers/brain2body-technical.html",
+      "name": "Brain2Body: The Next Generation In Body-Brain Interfacing. (Technical)",
+      "dateModified": "2026-12-12",
+      "encodingFormat": "text/html"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.html",
+      "name": "NeuroTranslation: A New Paradigm In Brain-Body Mapping. (Simple)",
+      "dateModified": "2026-12-12",
+      "encodingFormat": "text/html"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.html",
+      "name": "NeuroTranslation: A New Paradigm In Brain-Body Mapping. (Technical)",
+      "dateModified": "2026-12-12",
+      "encodingFormat": "text/html"
     }
   ]
 }
