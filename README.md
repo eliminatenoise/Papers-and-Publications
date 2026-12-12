@@ -7,6 +7,8 @@
 | **NeuroTranslation** | [Simple](https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.html) · [Technical](https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.html) | [Simple](https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.pdf) · [Technical](https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.pdf) |
 
 In Brain2Body, [guidance options](https://eliminatenoise.github.io/Papers-and-Publications/papers/brain2body-simple.html#guidance-options) distinguish information a learner uses from help that physically moves the hand. In NeuroTranslation, [the simulated handle](https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.html#handle-spike) shows how calculated forces affected a sensory forecast in one recording.
+
+In a [human reaching study](https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.html#human-wrist-coverage), the forecast circle grew wider with added model features. It covered more wrist positions. The score worsened because it also accounted for the extra width. [Methods and paired results](https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.html#human-wrist-coverage)
 <!-- END EDITIONS -->
 
 **NeuroTranslation proposes how a brain could direct a body with different anatomy, including a robot.** It examines a physics engine's role in training and deployment, the recordings needed to test the full movement and feedback loop, and results from a simulated arm. **Brain2Body** asks how to tell whether someone has learned a movement they previously needed help to perform.

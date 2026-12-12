@@ -252,6 +252,30 @@
     },
     {
       "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#neurotranslation-simple-human-wrist-coverage",
+      "identifier": "neurotranslation-simple-human-wrist-coverage",
+      "name": "Wrist position and forecast uncertainty · Simple",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "contentType": "text/html",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-simple.html#human-wrist-coverage"
+      }
+    },
+    {
+      "@type": "ReadAction",
+      "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#neurotranslation-technical-human-wrist-coverage",
+      "identifier": "neurotranslation-technical-human-wrist-coverage",
+      "name": "Wrist position and forecast uncertainty · Technical",
+      "target": {
+        "@type": "EntryPoint",
+        "httpMethod": "GET",
+        "contentType": "text/html",
+        "urlTemplate": "https://eliminatenoise.github.io/Papers-and-Publications/papers/neurotranslation-technical.html#human-wrist-coverage"
+      }
+    },
+    {
+      "@type": "ReadAction",
       "@id": "https://eliminatenoise.github.io/Papers-and-Publications/agent-resources.json#brain2body-simple-pdf",
       "identifier": "brain2body-simple-pdf",
       "name": "Open Brain2Body · Simple (PDF)",
